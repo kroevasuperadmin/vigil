@@ -23,3 +23,5 @@ AssemblyAI billing is duration-based; check the current plan before a long event
 ## Local transcription
 
 `transcribe.py` reads `ASSEMBLYAI_API_KEY` only from the environment. It downloads a URL as audio with yt-dlp, uploads raw bytes to AssemblyAI, then writes `output/transcript.json` and `.txt`. Use Actions for long sources.
+
+To strip AI co-author and "Generated with/by" lines from your commit messages, enable the repo hook once with `git config core.hooksPath .githooks`.
